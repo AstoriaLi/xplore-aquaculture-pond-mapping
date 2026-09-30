@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/bangladesh/Bangladesh_Landcover_Change_Maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: qWNkDZWf5CJNNN2HGSL84ZklqK+t18kFNK62AXk8snM19JW7dmtA71xfMTBACtlhP9QYEErSr7g=\nx-amz-request-id: 00H5C0KGS9BJFN72\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:41 GMT\nETag: \"320f8b1e07698ddc5b2b5be4c2d56e6a-6\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 46943637\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/brazil/brazil_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: VNn1vVqZFJOiVJiksYAJEPUCnURXDvsZUCLLotd1SCXf8DFQ1f7OQ6RMmr0s9QCNGxFlw5sw36k=\nx-amz-request-id: 00HBXB3XV43NPTKF\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:41 GMT\nETag: \"edf9b6bdde693e9d01a5a8cbc924fb60-40\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 334153032\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/cambodia/Cambodia_Landcover_Change_Maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: e7V1EXCoL1QGxbvLnC4PQSZeXLeVE16uqyg3yn5QoBCtARH9l+XbxWRpGcX/Bd5dI0Zua90i78k=\nx-amz-request-id: 00H2SEE7MF9ZYHA5\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:41 GMT\nETag: \"1c4178b7f7b5716088e111c0c6fd34f4-2\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 10363281\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/china/china_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: LraIpxTGokd4ZtQMbR7qDkVa9zlHoswspae52nfQBdY96v1kmuoYYfddAHufhn5lWBQd+lJGQPU=\nx-amz-request-id: 00HE8WJZ6B7QXYKG\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:42 GMT\nETag: \"8b7fa1987b284274a699e9841e39723d-27\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 223987026\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.us-west-2.amazonaws.com/data/v1.0/zip/ecuador/ecuador_landcover_change_maps_1999_2014_2018_2020_2022_2024.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: vMIcO1Q1hx+G9I2e8aezAPkLJNGgMUKKaAyqHUSa7Nhzq7ha6MrxVWFS48YO2IGbNIipZCO/uyjed8kCLI72NCih/VOj0cE0\nx-amz-request-id: 00H2FDJTRJRJKN5W\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Fri, 06 Feb 2026 05:15:05 GMT\nETag: \"02ee7ef3b7dce6d8f4527510c2cce1e0-2\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 28895391\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/el_salvador/elsalvador_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: bnws+dIMph7TmVC7TUBT+0DGrRQDfy12C5XhBIb2e03DrVPpEZQoqtzVar6UCtb7pqqkBTLGQ2E=\nx-amz-request-id: 00HE8F8WHPGZ3EQH\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:44 GMT\nETag: \"769e3b7f74d9dff9863b92cfde968060\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 4326542\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/honduras/honduras_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: 7Dxu0dc15V5hJTKaDLgn0dWxJBbgs1asAOvuRCfXhVX0I4/ApbfGGy9ziGMxNPb+l6O+GgQr+Pk=\nx-amz-request-id: 00H2BPQJ6QKDYYQB\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:44 GMT\nETag: \"5d18e4fb19a8f0f6c63250a98d341e4b-3\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 17230062\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/india/india_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: WpnARJsHJ8KQmnRClNzmHBr0DQf5bWK2G0PpYBa8ke3x071L1YpuCrtj33OyQSKwqxAJKlWuAfE=\nx-amz-request-id: 00H55JB3EDAHYC4Q\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:45 GMT\nETag: \"869bea1e55ee41e01ea2be4fd5affee9-21\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 171898946\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.us-west-2.amazonaws.com/data/v1.0/zip/indonesia/indonesia_landcover_change_maps_1999_2014_2018_2020_2022_2024.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: cS8SiSNTwyy+rSaPPrRYm/guAfTPKiInfaQBihNqQ3J6vYH/9Hx1rGJksd3zPdcbHl/SHNL3BGY=\nx-amz-request-id: 00H3578FKKNWW13Q\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Fri, 06 Feb 2026 05:48:25 GMT\nETag: \"04d35a3090445400e724388323131647-57\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 976983850\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/malaysia/Malaysia_Landcover_Change_Maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: XcLRPrbIMQYtdzdmg5aUBk/mzWS78AB73xk5h6GlbsAEezjJYr8hFEDiS8tQs+3W6ESuNVypA+U=\nx-amz-request-id: 00HA5VBCE691Y4FT\nDate: Wed, 30 Sep 2026 18:48:41 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:47 GMT\nETag: \"70f7d441020ac245bd81b50fe74829cf-12\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 99731345\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/mexico/mexico_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: eRDQVh3GI9e/juLsfsaWFZLsSRe9sndkkSVmhN95mX4Jm/GBSW8/t85ngNQfjJ3iFcAacPA45W8zbZ7wAFliQ+MYMeqtZqPN\nx-amz-request-id: EPBS7YBX2K1M6K38\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Mon, 18 Nov 2024 17:37:57 GMT\nETag: \"ae5fd83c3f9cfb2be4160a91d41b3171-32\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 265426927\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.us-west-2.amazonaws.com/data/v1.0/zip/myanmar/myanmar_landcover_change_maps_1999_2014_2018_2020_2022_2024.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: Z9x+v3Ge6BesetXxB92i66tVBdTkCb9STAK/LTvwCCyyIvW0is8sQ0IbVcV4DUzUBDQLC9aSVFI=\nx-amz-request-id: EPBQTM4TBBPVG1BV\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Fri, 06 Feb 2026 05:30:08 GMT\nETag: \"0749b099f24b0db2f07c5a1f071b197e-9\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Type: application/zip\nContent-Length: 145400736\nServer: AmazonS3\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/nicaragua/nicaragua_landcover_change_maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: UFgn1oufxujAoMdqzg09HwYUWWXzYMyA0X38Ku8SA8T8lgR1qke9WuvY7yvUahwiL81n1Fir3EEfbHbFg74U8RmI7dAxx1LU\nx-amz-request-id: EPBS9MRP96W0D395\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Thu, 30 Jan 2025 20:12:03 GMT\nETag: \"eff1c449dcc58114335cb96daf12fe5c-5\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 39306158\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/philippines/Philippines_Change_Persistence_Maps_1999_to_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: oHLuui0XCvXZbGnYIozmckPM16gansQTlRcaLeeG9DS5F6FazGOVSVndUccxdb3rGbXscdopUj/JDp/4huQMnze8tWk7Z4pE\nx-amz-request-id: EPBGFWT74CCE3R0V\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Mon, 18 Nov 2024 17:38:10 GMT\nETag: \"456aacb1e384b8bb66c3391f9dad20e3-22\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 179270537\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.amazonaws.com/data/v1.0/zip/sri_lanka/SriLanka_Landcover_Change_Maps_1999_2014_2018_2020_2022.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: IC6P1/6cvN18HP5oLFtYvAPLoq/YBbndF97On1sVogo5kBllDrjrhkAWmuZrEvleTHgGAA+Qbs48w7TEeoF+q8fbVveDdChf\nx-amz-request-id: EPBPRZ83C9WG8WK2\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Mon, 18 Nov 2024 17:38:37 GMT\nETag: \"f2c1725f5ac434a09cb180ef2fef02dd-3\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 19527628\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.us-west-2.amazonaws.com/data/v1.0/zip/thailand/thailand_landcover_change_maps_1999_2014_2018_2020_2022_2024.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: 4nMNuGUj676tOCHJkdRvWXkHH7OkmhCEVpMmeBM6O+rcXe49D7YUkSDr9+rZeUFQgQ1weIyhcn4Eh6BGLt9b+/b+0aWgqFJp\nx-amz-request-id: EPBVVHBJKC1W5JG7\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Fri, 06 Feb 2026 05:27:57 GMT\nETag: \"4e604df0526c5825b37535d0ced49ee7-6\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 87699848\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  },
+  {
+    "url": "https://clarkcga-aquaculture.s3.us-west-2.amazonaws.com/data/v1.0/zip/vietnam/vietnam_landcover_change_maps_1999_2014_2018_2020_2022_2024.zip",
+    "headers": "HTTP/1.1 200 OK\nx-amz-id-2: bI3cpBGgsYm+yQNdfJ8Qw6GSZVl0gMx3w9lmpcf4UtSRCNZONx6Dzf4x/a486DG77p+UJpyyEjy1Qe/FxH3zYLUtPKgAJTC9\nx-amz-request-id: EPBT3HYNVXRFVJDY\nServer: AmazonS3\nDate: Wed, 30 Sep 2026 18:48:42 GMT\nLast-Modified: Fri, 06 Feb 2026 05:26:22 GMT\nETag: \"7f87a4292512970883baf0b5b6816b8f-7\"\nx-amz-storage-class: INTELLIGENT_TIERING\nx-amz-server-side-encryption: AES256\nAccept-Ranges: bytes\nContent-Length: 117268063\nContent-Type: application/zip\n\n",
+    "returncode": 0
+  }
+]
